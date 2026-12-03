@@ -1,0 +1,14 @@
+# H&M raw dataset
+data/raw/
+
+# Processed and analytical data
+data/processed/
+data/analytical/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# macOS
+.DS_Store
